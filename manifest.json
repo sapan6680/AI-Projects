@@ -1,0 +1,17 @@
+
+{
+  "name": "Prabhudas Jewelers POS",
+  "short_name": "PJ POS",
+  "description": "Premium Cloud Jewelry Billing & Inventory",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#B8860B",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2697/2697332.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

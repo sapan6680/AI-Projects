@@ -1,0 +1,8 @@
+{
+  "name": "Prabhudas Jewelers AI-Powered Cloud POS",
+  "description": "A high-end jewelry management system integrated with Gemini AI for intelligent business insights, automated inventory analysis, and luxury retail strategy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
